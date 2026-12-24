@@ -1,0 +1,182 @@
+﻿:root {
+    --background: #f5f6f8;
+    --surface: #ffffff;
+    --text-primary: #202630;
+    --text-secondary: #687280;
+    --border: #dce1e7;
+    --accent: #315f96;
+    --max-width: 1100px;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text-primary);
+    font-family: Arial,"Microsoft YaHei",sans-serif;
+    line-height:1.7;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+/*全局导航*/
+
+.site-header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap:16px;
+}
+
+.site-name {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap:24px;
+}
+
+.main-nav span {
+    color: var(--text-secondary);
+}
+
+/*页面主题*/
+
+.main-container {
+    --max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+.hero {
+    padding: 32px 0;
+}
+
+.hero h1 {
+    font-size:clamp(28px,5vw,42px);
+    margin:12px 0;
+}
+
+.eyebrow{
+    color:var(--accent);
+    letter-spacing:2px;
+    font-size:13px;
+}
+
+.site-description {
+    color: var(--text-secondary);
+    font-size:17px;
+}
+
+.preview-note {
+    color: var(--text-secondary);
+    font-size:13px;
+}
+
+.content-section {
+    margin: 36px 0;
+}
+
+/*领域卡片*/
+
+.domain-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 16px;
+}
+
+.domain-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+}
+
+    .domain-card h3 {
+        margin: 0 0 10px;
+    }
+
+    .domain-card p {
+        color: var(--text-secondary);
+    }
+
+/* 文章列表 */
+
+.post-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 16px;
+}
+
+    .post-card h3 {
+        margin: 8px 0;
+    }
+
+.post-summary {
+    color: var(--text-secondary);
+}
+
+.post-meta {
+    font-size: 13px;
+    color: var(--accent);
+}
+
+.all-posts {
+    text-align: center;
+    margin-top: 24px;
+}
+
+/* 页脚 */
+
+.site-footer {
+    text-align: center;
+    padding: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+/* 移动端适配 */
+
+@media (max-width: 800px) {
+
+    .domain-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+
+    .domain-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .main-container {
+        padding: 16px;
+    }
+
+    .main-nav {
+        gap: 16px;
+    }
+}

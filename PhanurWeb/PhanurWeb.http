@@ -1,0 +1,46 @@
+@PhanurWeb_HostAddress = https://localhost:7231
+
+GET {{PhanurWeb_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST {{PhanurWeb_HostAddress}}/WeatherForecast/echo
+Content-Type: application/json
+Accept: application/json
+
+{
+    "date": "2026-12-10",
+    "temperatureC": 15,
+    "summary": "Mild"
+}
+
+###
+
+GET {{PhanurWeb_HostAddress}}/api/v1/categories
+Accept: application/json
+
+###
+
+GET {{PhanurWeb_HostAddress}}/api/v1/posts
+Accept: application/json
+
+###
+
+GET {{PhanurWeb_HostAddress}}/api/v1/posts?categoryId=4
+Accept: application/json
+
+###
+
+GET {{PhanurWeb_HostAddress}}/api/v1/posts?page=1&pageSize=2
+Accept: application/json
+
+###
+
+GET {{PhanurWeb_HostAddress}}/api/v1/posts/by-slug/personal-digital-space
+Accept: application/json
+
+###
+
+GET {{PhanurWeb_HostAddress}}/api/v1/posts/by-slug/not-found-test
+Accept: application/json
