@@ -1,3 +1,32 @@
+# PhanurWeb · 数字产品与设计文档索引
+
+**设计文档版本：v0.1.0**　|　**阶段记录日期：2026-12-29**
+
+本目录记录 PhanurWeb 首版发布前的产品定位、世界观、视觉设计、关口交互及创作过程。设计文档版本独立于软件版本，不等于上线验收。
+
+| 文档 | 用途 |
+| --- | --- |
+| [ProductDesignOutline.md](ProductDesignOutline.md) | 当前有效方向、功能边界、叙事与交互方案 |
+| [ArtDirection.md](ArtDirection.md) | 美术风格、人物动态、环境和 UI 视觉语言 |
+| [DesignJournal.md](DesignJournal.md) | 创作历程、参考方法、迭代与决策理由 |
+| [DesignProgress.md](DesignProgress.md) | 任务清单、统计口径、后续评审条件 |
+
+## 美术资产索引
+
+| 资产 | 用途与状态 |
+| --- | --- |
+| [character/Aether.png](character/Aether.png) | 已有角色基础设定参考；不被 UI 概念图替换 |
+| [background/OrbitalPort.png](background/OrbitalPort.png) | 已有轨道接驳港场景参考（手机端）；保留原图 |
+| [ui/DialogueUIConcept.png](ui/DialogueUIConcept.png) | 经认可的 UI 视觉方向参考；人物与背景不是正式设定更新 |
+
+状态标识：**确认**（阶段性认可）、**建议**（待工程评审或细化）、**待完成**（尚未交付）、**远期**（不承诺首版）。如后续修订，以最新明确决策为准，不删除旧纪要。
+
+## 历史记录：2026-12-24 首次设计研讨
+
+以下原始纪要完整保留（当时的候选方案与进度不代表当前结论）。
+
+---
+
 # PhanurWeb · 数字产品与设计
 
 2026 年 12 月 24 日 · 首次设计研讨纪要 · 文档 v0.1  
